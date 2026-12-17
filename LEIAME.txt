@@ -1,0 +1,13 @@
+COMO PUBLICAR (grátis)
+1. Crie uma conta em github.com e um repositório novo.
+2. Envie todos estes arquivos, mantendo a pasta "netlify".
+3. Em netlify.com, entre com o GitHub, importe o repositório e clique em Deploy.
+   (Não arraste a pasta: assim a busca de fotos não funciona.)
+4. Coloque o endereço gerado na bio do TikTok.
+
+NOVO PRODUTO
+Edite produtos.js no GitHub, copie uma linha { ... }, e troque o link. Salve.
+
+SE A FOTO NÃO APARECER OU ESTIVER ERRADA
+No produto, clique com o botão direito na foto > "Copiar endereço da imagem"
+e cole em foto: "". Preencha também nome: "".
