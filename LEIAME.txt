@@ -7,6 +7,8 @@ COMO PUBLICAR (grátis)
 
 NOVO PRODUTO
 Edite produtos.js no GitHub, copie uma linha { ... }, e troque o link. Salve.
+O link pode ser do Mercado Livre ou de um produto Shopify (com /products/ no endereço).
+O primeiro produto da lista aparece em destaque.
 
 SE A FOTO NÃO APARECER OU ESTIVER ERRADA
 No produto, clique com o botão direito na foto > "Copiar endereço da imagem"
